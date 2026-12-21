@@ -1,6 +1,6 @@
 module github.com/devcyclehq/sdk-proxy/v2
 
-go 1.25.0
+go 1.27.0
 
 require (
 	github.com/devcyclehq/go-server-sdk/v2 v2.25.0
